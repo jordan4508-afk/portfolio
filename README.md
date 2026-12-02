@@ -432,3 +432,4 @@ main {
 }
 
 images/fresno-exchange-design.png
+images/graphic-design.png
