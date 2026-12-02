@@ -401,3 +401,32 @@
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
 </body>
 </html>
+
+body {
+    margin: 0;
+    background-color: bisque;
+}
+
+.primary-red {
+    background-color: azure;
+}
+
+main {
+    min-height: 70vh;
+}
+
+.site-footer {
+    padding: 2rem 0;
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+}
+
+.project-btn {
+    background-color: coral;
+    border: 3px solid white;
+    color: black;
+}
