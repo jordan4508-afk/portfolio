@@ -430,3 +430,5 @@ main {
     border: 3px solid white;
     color: black;
 }
+
+images/fresno-exchange-design.png
