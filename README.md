@@ -434,3 +434,4 @@ main {
 images/fresno-exchange-design.png
 images/graphic-design.png
 images/ice-cream-illustrator.png
+images/infographic-project.png
